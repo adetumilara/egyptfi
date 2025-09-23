@@ -17,7 +17,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files
-.env
 
 # vercel
 .vercel
@@ -49,3 +48,4 @@ CONTRACT_FIRST_REGISTRATION_FLOW.md
 egyptfi_complete.zip
 # clerk configuration (can include secrets)
 /.clerk/
+config.bat
